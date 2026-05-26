@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SecureStorageLabJava</string>
+    <string name="save_success">Sauvegarde terminée.\nNom: %1$s\nLangue: %2$s\nThème: %3$s</string>
+    <string name="load_success">Données chargées.\nNom: %1$s\nToken len: %2$d</string>
+    <string name="json_success">JSON sauvegardé avec succès.</string>
+    <string name="json_error">Erreur JSON : %1$s</string>
+    <string name="students_loaded">Étudiants chargés : %1$d</string>
+    <string name="clear_success">Toutes les données ont été effacées.</string>
+    <string name="token_error">Erreur chiffrement token : %1$s</string>
+    <string name="note_absent">(note.txt absent)</string>
+    <string name="json_load_desc">Chargement fichier JSON terminé.\nnote=%1$s\nstudents=%2$d\n</string>
+</resources>
